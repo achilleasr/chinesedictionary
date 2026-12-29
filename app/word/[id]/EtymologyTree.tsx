@@ -247,7 +247,7 @@ export default function EtymologyTree({
             <div
               key={n.key}
               style={style}
-              className={`${box} border-2 border-gray-900 bg-white bg-gray-950`}
+              className={`${box} border-2 border-gray-900 bg-gray-950`}
             >
               {inner}
             </div>
