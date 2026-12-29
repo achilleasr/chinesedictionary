@@ -11,11 +11,11 @@ type RadicalOpt = {
 }
 
 const input =
-  'w-full rounded border border-gray-300 dark:border-gray-700 bg-transparent px-3 py-2 focus:outline-none focus:border-red-500'
-const select = `${input} dark:bg-gray-950`
+  'w-full rounded border border-gray-700 bg-transparent px-3 py-2 focus:outline-none focus:border-red-500'
+const select = `${input} bg-gray-950`
 const label = 'block text-xs uppercase tracking-wide text-gray-400 mb-1'
 const smallBtn =
-  'px-2 py-1 text-sm rounded border border-gray-300 dark:border-gray-700 text-gray-500 hover:text-red-500 hover:border-red-500 disabled:opacity-30'
+  'px-2 py-1 text-sm rounded border border-gray-700 text-gray-500 hover:text-red-500 hover:border-red-500 disabled:opacity-30'
 
 export default function WordEditor({
   wordId,
@@ -140,7 +140,7 @@ export default function WordEditor({
         {draft.meanings.map((m, i) => (
           <li
             key={m.id ?? `new-${i}`}
-            className="rounded border border-gray-200 dark:border-gray-800 p-3 space-y-3"
+            className="rounded border border-gray-800 p-3 space-y-3"
           >
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-gray-400 w-6">{i + 1}.</span>
@@ -187,7 +187,7 @@ export default function WordEditor({
       <button className={`${smallBtn} mt-3`} onClick={addMeaning}>+ Add meaning</button>
 
       {/* Save bar */}
-      <div className="sticky bottom-0 mt-8 -mx-4 px-4 py-3 flex items-center gap-4 border-t border-gray-200 dark:border-gray-800 bg-white/90 dark:bg-gray-950/90 backdrop-blur">
+      <div className="sticky bottom-0 mt-8 -mx-4 px-4 py-3 flex items-center gap-4 border-t border-gray-800 bg-gray-950/90 backdrop-blur">
         <button
           onClick={save}
           disabled={!dirty || pending}

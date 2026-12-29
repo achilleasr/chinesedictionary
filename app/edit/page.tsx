@@ -24,7 +24,7 @@ export default async function EditLogin({
 
 
   return (
-    <main className="max-w-sm mx-auto px-4 py-24 text-gray-900 dark:text-gray-100">
+    <main className="max-w-sm mx-auto px-4 py-24 text-gray-100">
       <h1 className="text-2xl font-bold mb-6">Teacher login</h1>
       {teacher ? (
         <div className="space-y-4">
@@ -41,7 +41,7 @@ export default async function EditLogin({
             type="password"
             placeholder="Password"
             autoFocus
-            className="w-full rounded border border-gray-300 dark:border-gray-700 bg-transparent px-3 py-2"
+            className="w-full rounded border border-gray-700 bg-transparent px-3 py-2"
           />
           {error && <p className="text-sm text-red-500">Wrong password.</p>}
           <button className={btn}>Log in</button>
