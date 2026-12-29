@@ -44,11 +44,11 @@ export default async function RadicalsPage({
 
       <header className="mt-6">
         <h1 className="text-4xl font-bold">{t.allRadicals}</h1>
-        <p className="mt-1 text-gray-500 dark:text-gray-400">{rows.length}</p>
+        <p className="mt-1 text-gray-400">{rows.length}</p>
       </header>
 
       {rows.length === 0 && (
-        <p className="mt-8 text-gray-500 dark:text-gray-400">
+        <p className="mt-8 text-gray-400">
           No radicals in the database yet.
         </p>
       )}
@@ -78,7 +78,7 @@ export default async function RadicalsPage({
                     </span>
 
                     {r.pinyin && (
-                      <span className="block text-sm text-gray-500 dark:text-gray-400">
+                      <span className="block text-sm text-gray-400">
                         {r.pinyin}
                       </span>
                     )}

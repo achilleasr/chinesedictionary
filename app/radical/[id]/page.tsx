@@ -63,7 +63,7 @@ const radicalId = parseId(id, 32767)
         </p>
         <h1 className="text-7xl font-bold">{radical.character}</h1>
         {radical.pinyin && (
-          <p className="text-2xl text-gray-500 dark:text-gray-400 mt-1">
+          <p className="text-2xl text-gray-400 mt-1">
             {radical.pinyin}
           </p>
         )}

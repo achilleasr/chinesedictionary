@@ -202,7 +202,7 @@ export default function EtymologyTree({
               fill="none"
               strokeWidth={1.5}
               vectorEffect="non-scaling-stroke"
-              className="stroke-gray-300 dark:stroke-gray-700"
+              className="stroke-gray-700"
             />
           )
         })}
@@ -247,7 +247,7 @@ export default function EtymologyTree({
             <div
               key={n.key}
               style={style}
-              className={`${box} border-2 border-gray-900 bg-white dark:border-gray-100 dark:bg-gray-950`}
+              className={`${box} border-2 border-gray-900 bg-white bg-gray-950`}
             >
               {inner}
             </div>
@@ -258,10 +258,10 @@ export default function EtymologyTree({
             key={n.key}
             href={n.href}
             style={style}
-            className={`${box} bg-white hover:border-red-500 hover:text-red-500 dark:bg-gray-950 ${
+            className={`${box}  hover:border-red-500 hover:text-red-500 bg-gray-950 ${
               n.radical
-                ? 'border-dashed border-red-300 dark:border-red-900'
-                : 'border-gray-300 dark:border-gray-700'
+                ? 'border-dashed border-red-900'
+                : 'border-gray-700'
             }`}
           >
             {inner}

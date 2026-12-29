@@ -206,7 +206,7 @@ export default async function WordPage({
             <>
               <header className="mt-6">
                 <h1 className="text-6xl font-bold">{word.hanzi}</h1>
-                <p className="text-2xl text-gray-500 dark:text-gray-400 mt-1">
+                <p className="text-2xl text-gray-400 mt-1">
                   {word.pinyin}
                 </p>
                 {word.radical && (
@@ -242,7 +242,7 @@ export default async function WordPage({
                           </div>
 
                           {examples.length > 0 && (
-                            <ul className="mt-3 ml-6 space-y-3 border-l-2 border-gray-200 dark:border-gray-800 pl-4">
+                            <ul className="mt-3 ml-6 space-y-3 border-l-2 border-gray-800 pl-4">
                               {examples.map((s) => {
                                 const translation = pickByLang(lang, s.english, s.greek)
                                 return (
